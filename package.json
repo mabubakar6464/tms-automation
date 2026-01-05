@@ -10,6 +10,8 @@
     "cy:run": "npx cypress run", 
     "cy:login": "npx cypress run --spec \"cypress/e2e/login.cy.js\"",
     "cy:trucks": "npx cypress run --spec \"cypress/e2e/trucks.cy.js\"",
-    "cy:trailers": "npx cypress run --spec \"cypress/e2e/trailers.cy.js\""
+    "cy:trailers": "npx cypress run --spec \"cypress/e2e/trailers.cy.js\"",
+
+    "cy:stage": "npx cypress run --config-file cypress.config.stage.js"
   }
 }
